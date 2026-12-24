@@ -2,6 +2,7 @@
 *.zip
 training_log.json
 training_log.csv
+*.log
 *.docx
 *.pptx
 target/
@@ -11,8 +12,26 @@ __pycache__/
 *.so
 *.dll
 .venv/
+venv/
 *.exe
 data/
 *.pgn
 *.tar
 *.tar.bz2
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
